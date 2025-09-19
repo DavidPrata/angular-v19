@@ -1,0 +1,55 @@
+{
+  "hash": "91c79eb9",
+  "configHash": "48ba4c66",
+  "lockfileHash": "7bab3b5c",
+  "browserHash": "82599a47",
+  "optimized": {
+    "@angular/common": {
+      "src": "../../../../../../node_modules/@angular/common/fesm2022/common.mjs",
+      "file": "@angular_common.js",
+      "fileHash": "5d0883bf",
+      "needsInterop": false
+    },
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "5e248086",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "7c099a5f",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "d26e7ba3",
+      "needsInterop": false
+    },
+    "angular-highcharts": {
+      "src": "../../../../../../node_modules/angular-highcharts/fesm2022/angular-highcharts.mjs",
+      "file": "angular-highcharts.js",
+      "fileHash": "79e383b6",
+      "needsInterop": false
+    },
+    "lucide-angular": {
+      "src": "../../../../../../node_modules/lucide-angular/fesm2020/lucide-angular.mjs",
+      "file": "lucide-angular.js",
+      "fileHash": "3fdcbf72",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-D4RGHWX5": {
+      "file": "chunk-D4RGHWX5.js"
+    },
+    "chunk-SEX5DZOQ": {
+      "file": "chunk-SEX5DZOQ.js"
+    },
+    "chunk-OQKTHWZ6": {
+      "file": "chunk-OQKTHWZ6.js"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+.transfer-list {
+  h2 {
+    color: #474747;
+  }
+  button.add-t {
+    padding: 0.5rem 1.25rem;
+    border-radius: 1.2rem;
+    border: 2px solid #1eda9b;
+    font-family: Helvetica, Arial, sans-serif;
+    font-weight: 500;
+    background: none;
+    color: #1eda9b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: #1eda9b;
+      color: #fff;
+    }
+
+    &.active {
+      background: #0fbd83;
+      color: #fff;
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+  li {
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+  ul {
+    padding: 0;
+  }
+  ul li span {
+    margin-right: 10px;
+  }
+  .completed { text-decoration: line-through; color: gray; }
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  border-radius: 0.25rem; 
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.icon-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.icon-btn.delete:hover {
+  background-color: #fee2e2;
+}
+
+.icon {
+  scale: 0.6;
+  color: #4b5563;
+}
+
+.icon-btn.delete .icon {
+  color: #dc2626;
+}
